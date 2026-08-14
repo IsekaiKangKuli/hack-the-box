@@ -107,10 +107,8 @@ overly broad purpose (e.g., letting a script bind to a low port or drop/regain p
 never scoped down, leaving every user on the box with a trivial path to root.
 
 ## Flags
-- user.txt: obtained via SSH as `nathan` after FTP credential reuse; stored at
-  `/home/kali/hackthebox/Cap_htb/loot/user.txt`
-- root.txt: obtained via the `python3.8` `cap_setuid` escalation; stored at
-  `/home/kali/hackthebox/Cap_htb/loot/root.txt`
+- user.txt: obtained via SSH as `nathan` after FTP credential reuse; 
+- root.txt: obtained via the `python3.8` `cap_setuid` escalation; 
 
 ## Lessons & Techniques
 - **IDOR (CWE-639):** Any endpoint that accepts a client-controlled ID to fetch a resource
